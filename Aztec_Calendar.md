@@ -1,0 +1,3 @@
+# Aztec Calendar
+
+This is a placeholder document about the Aztec calendar. The Aztec calendar was a complex and sophisticated system used by the Aztec people in ancient Mesoamerica. It was composed of a 365-day calendar cycle called *xiuhpohualli* (year count) and a 260-day ritual cycle called *tonalpohualli* (day count). These two cycles ran concurrently, forming a 52-year 'calendar round'. The calendar played a crucial role in Aztec religion, agriculture, and daily life, dictating auspicious days for ceremonies, planting, and other activities. Further details and historical accuracy to be added.
